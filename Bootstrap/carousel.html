@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <!-- Basic HTML Information -->
+    <meta charset="utf-8">
+
+    <!-- Makes website responsive -->
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1"
+    >
+
+    <!-- Page Title -->
+    <title>Wonders of the Universe</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+        crossorigin="anonymous"
+    >
+
+    <!-- Small Custom CSS -->
+    <style>
+
+        body {
+            background-color: #fae7cb;
+        }
+
+        .carousel-item img {
+            height: 450px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .carousel-caption {
+            text-shadow: 1px 1px 5px black;
+        }
+
+        .carousel-caption p {
+            background-color: rgba(0, 0, 0, 0.65);
+            padding: 8px;
+            border-radius: 8px;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- Main Container -->
+    <div class="container mt-5">
+
+
+        <!-- Page Heading -->
+        <h1 class="text-center mb-2 text-primary fw-bold">
+            Wonders of the Universe
+        </h1>
+
+        <p class="text-center text-secondary mb-4">
+            Explore some fascinating objects in space
+        </p>
+
+
+        <!-- Carousel Row -->
+        <div class="row justify-content-center">
+
+
+            <!-- Carousel Column -->
+            <div class="col-md-9 col-lg-8">
+
+
+                <!-- Carousel -->
+                <div
+                    id="universeCarousel"
+                    class="carousel slide shadow"
+                    data-bs-ride="carousel"
+                >
+
+
+                    <!-- Indicators -->
+                    <div class="carousel-indicators">
+
+                        <button
+                            type="button"
+                            data-bs-target="#universeCarousel"
+                            data-bs-slide-to="0"
+                            class="active"
+                        >
+                        </button>
+
+                        <button
+                            type="button"
+                            data-bs-target="#universeCarousel"
+                            data-bs-slide-to="1"
+                        >
+                        </button>
+
+                        <button
+                            type="button"
+                            data-bs-target="#universeCarousel"
+                            data-bs-slide-to="2"
+                        >
+                        </button>
+
+                        <button
+                            type="button"
+                            data-bs-target="#universeCarousel"
+                            data-bs-slide-to="3"
+                        >
+                        </button>
+
+                        <button
+                            type="button"
+                            data-bs-target="#universeCarousel"
+                            data-bs-slide-to="4"
+                        >
+                        </button>
+
+                        <button
+                            type="button"
+                            data-bs-target="#universeCarousel"
+                            data-bs-slide-to="5"
+                        >
+                        </button>
+
+                        <button
+                            type="button"
+                            data-bs-target="#universeCarousel"
+                            data-bs-slide-to="6"
+                        >
+                        </button>
+
+                    </div>
+
+
+                    <!-- Carousel Slides -->
+                    <div class="carousel-inner">
+
+
+                        <!-- Earth -->
+                        <div class="carousel-item active">
+
+                            <img
+                                src="images/earth.jpg"
+                                class="d-block w-100"
+                                alt="Earth"
+                            >
+
+                            <div class="carousel-caption">
+
+                                <h3>Earth</h3>
+
+                                <p>
+                                    Our home planet, filled with oceans,
+                                    mountains and life.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Moon -->
+                        <div class="carousel-item">
+
+                            <img
+                                src="images/moon.jpg"
+                                class="d-block w-100"
+                                alt="Moon"
+                            >
+
+                            <div class="carousel-caption">
+
+                                <h3>Moon</h3>
+
+                                <p>
+                                    Earth's natural satellite and a world
+                                    covered with craters.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Sun -->
+                        <div class="carousel-item">
+
+                            <img
+                                src="images/sun.jpg"
+                                class="d-block w-100"
+                                alt="Sun"
+                            >
+
+                            <div class="carousel-caption">
+
+                                <h3>Sun</h3>
+
+                                <p>
+                                    The star at the center of our solar
+                                    system provides light and energy.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Mars -->
+                        <div class="carousel-item">
+
+                            <img
+                                src="images/mars.jpg"
+                                class="d-block w-100"
+                                alt="Mars"
+                            >
+
+                            <div class="carousel-caption">
+
+                                <h3>Mars</h3>
+
+                                <p>
+                                    The Red Planet is known for its dusty
+                                    surface and giant volcanoes.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Saturn -->
+                        <div class="carousel-item">
+
+                            <img
+                                src="images/saturn.jpg"
+                                class="d-block w-100"
+                                alt="Saturn"
+                            >
+
+                            <div class="carousel-caption">
+
+                                <h3>Saturn</h3>
+
+                                <p>
+                                    A beautiful gas giant famous for its
+                                    spectacular ring system.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Milky Way -->
+                        <div class="carousel-item">
+
+                            <img
+                                src="images/milkyway.jpg"
+                                class="d-block w-100"
+                                alt="Milky Way Galaxy"
+                            >
+
+                            <div class="carousel-caption">
+
+                                <h3>Milky Way</h3>
+
+                                <p>
+                                    Our galaxy is home to billions of stars,
+                                    including our Sun.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Black Hole -->
+                        <div class="carousel-item">
+
+                            <img
+                                src="images/blackhole.jpg"
+                                class="d-block w-100"
+                                alt="Black Hole"
+                            >
+
+                            <div class="carousel-caption">
+
+                                <h3>Black Hole</h3>
+
+                                <p>
+                                    An extremely dense object whose gravity
+                                    is strong enough to trap light.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+
+                    <!-- Previous Button -->
+                    <button
+                        class="carousel-control-prev"
+                        type="button"
+                        data-bs-target="#universeCarousel"
+                        data-bs-slide="prev"
+                    >
+
+                        <span class="carousel-control-prev-icon">
+                        </span>
+
+                        <span class="visually-hidden">
+                            Previous
+                        </span>
+
+                    </button>
+
+
+                    <!-- Next Button -->
+                    <button
+                        class="carousel-control-next"
+                        type="button"
+                        data-bs-target="#universeCarousel"
+                        data-bs-slide="next"
+                    >
+
+                        <span class="carousel-control-next-icon">
+                        </span>
+
+                        <span class="visually-hidden">
+                            Next
+                        </span>
+
+                    </button>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+    <!-- Footer -->
+    <div class="container-fluid mt-5">
+
+        <p class="text-center text-primary-emphasis">
+            Bootstrap Accordion Practice | Ruchika
+        </p>
+
+    </div>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"
+    >
+    </script>
+
+
+</body>
+
+</html>
