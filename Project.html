@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -7,32 +8,33 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-   <link rel="stylesheet" href="style.css">
-    
+    <link rel="stylesheet" href="style.css">
+
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
+
         body {
             font-family: 'Poppins', sans-serif;
             background:
                 linear-gradient(
-                135deg,
-                #FFF7F2,
-                #F7F3FF,
-                #EEF7FF,
-                #F4FFF8
-            );
-
-            color:#4B5563;
+                    135deg,
+                    #FFF7F2,
+                    #F7F3FF,
+                    #EEF7FF,
+                    #F4FFF8
+                );
+            color: #4B5563;
             min-height: 100vh;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
             align-items: center;
         }
+
         .project-dashboard {
             text-align: center;
             padding: 60px 20px;
@@ -41,14 +43,12 @@
             margin: auto;
         }
 
-
         .project-dashboard h1 {
-             font-size: 42px;
-             font-weight: 700;
-             margin-bottom: 8px;
-             color:#374151;
-         }
-
+            font-size: 42px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: #374151;
+        }
 
         .title-divider {
             display: flex;
@@ -58,17 +58,20 @@
             margin-top: 12px;
             margin-bottom: 40px;
         }
+
         .title-divider .line {
             width: 60px;
             height: 2px;
             background: #ff5b2e;
         }
+
         .title-divider .dot {
             width: 8px;
             height: 8px;
             background: #ff5b2e;
             border-radius: 50%;
         }
+
         .project-desc {
             color: #6B7280;
             font-size: 18px;
@@ -77,92 +80,73 @@
             margin: 0 auto 50px auto;
         }
 
-
-       .portal-grid {
-    display: flex;
-    justify-content: center;
-    align-items: stretch;
-    gap: 24px;
-    width: 100%;
-    flex-wrap: wrap;
-}
-
+        .portal-grid {
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            gap: 24px;
+            width: 100%;
+            flex-wrap: wrap;
+        }
 
         .portal-card {
-    position: relative;
-    background: rgba(255,255,255,0.72);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-
-    border: 1px solid rgba(255,255,255,0.75);
-
-    box-shadow:
-        0 10px 30px rgba(31,41,55,0.08),
-        0 2px 8px rgba(31,41,55,0.04);
-
-    padding: 38px 30px;
-    border-radius: 22px;
-
-    flex: 1;
-    min-width: 280px;
-    max-width: 360px;
-
-    min-height: 280px;
-
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-
-    text-align: left;
-
-    transition:
-        transform 0.35s ease,
-        box-shadow 0.35s ease,
-        border-color 0.35s ease;
-
-    overflow: hidden;
-}
+            position: relative;
+            background: rgba(255,255,255,0.72);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255,255,255,0.75);
+            box-shadow:
+                0 10px 30px rgba(31,41,55,0.08),
+                0 2px 8px rgba(31,41,55,0.04);
+            padding: 38px 30px;
+            border-radius: 22px;
+            flex: 1;
+            min-width: 280px;
+            max-width: 360px;
+            min-height: 280px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            text-align: left;
+            transition:
+                transform 0.35s ease,
+                box-shadow 0.35s ease,
+                border-color 0.35s ease;
+            overflow: hidden;
+        }
 
         .portal-card:hover {
-    transform: translateY(-10px);
-
-    border-color: rgba(109,91,208,0.35);
-
-    box-shadow:
-        0 22px 45px rgba(31,41,55,0.12),
-        0 5px 15px rgba(109,91,208,0.08);
-}
-
+            transform: translateY(-10px);
+            border-color: rgba(109,91,208,0.35);
+            box-shadow:
+                0 22px 45px rgba(31,41,55,0.12),
+                0 5px 15px rgba(109,91,208,0.08);
+        }
 
         .portal-card h3 {
             font-size: 24px;
-            color:#374151;
+            color: #374151;
             margin-bottom: 15px;
         }
+
         .portal-card p {
-            color:#6B7280;
+            color: #6B7280;
             font-size: 15px;
             line-height: 24px;
             margin-bottom: 30px;
         }
 
-
         .launch-btn {
-    display: inline-block;
-    padding: 13px 20px;
-
-    text-decoration: none;
-    font-weight: 600;
-    font-size: 14px;
-
-    border-radius: 10px;
-
-    transition: 0.3s ease;
-
-    width: 100%;
-    text-align: center;
-}
-
+            display: inline-block;
+            padding: 13px 20px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            border-radius: 10px;
+            transition: 0.3s ease;
+            width: 100%;
+            text-align: center;
+        }
 
         .btn-orange {
             background: #ff5b2e;
@@ -170,70 +154,65 @@
         }
 
         .btn-orange:hover,
-.btn-yellow:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 8px 18px rgba(0,0,0,0.10);
-}
-        
+        .btn-yellow:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 18px rgba(0,0,0,0.10);
+        }
+
         .btn-yellow {
             background: #ffb703;
             color: #0f172a;
         }
-       
 
-        .home-btn{
-             display:inline-block;
-             margin-top:20px;
-             padding:12px 24px;
-              background:
-               linear-gradient(
-               to right,
-             #A5D8FF,
-             #D8B4FE
-         );
-
-             color:#374151;
-             text-decoration:none;
-             border-radius:8px;
-             transition:0.3s;
-             margin-bottom:40px;
+        .home-btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 24px;
+            background:
+                linear-gradient(
+                    to right,
+                    #A5D8FF,
+                    #D8B4FE
+                );
+            color: #374151;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: 0.3s;
+            margin-bottom: 40px;
         }
 
-      .home-btn:hover{
-             transform:translateY(-3px);
-      }
+        .home-btn:hover {
+            transform: translateY(-3px);
+        }
 
-      .project-number {
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 1.5px;
-    color: #6D5BD0;
-    margin-bottom: 18px;
-    text-transform: uppercase;
-}
+        .project-number {
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            color: #6D5BD0;
+            margin-bottom: 18px;
+            text-transform: uppercase;
+        }
 
-
-      .section-title{
-    margin-bottom:30px;
-    color:#6D5BD0;
-    font-size:30px;
-    font-weight:600;
-    }
-
+        .section-title {
+            margin-bottom: 30px;
+            color: #6D5BD0;
+            font-size: 30px;
+            font-weight: 600;
+        }
 
         .footer {
             width: 100%;
             padding: 25px;
             text-align: center;
             border-top: 1px solid #1e293b;
-            background:#ffffffa8;
-            backdrop-filter:blur(5px);
-            box-shadow:0 -2px 10px rgba(0,0,0,0.03);
+            background: #ffffffa8;
+            backdrop-filter: blur(5px);
+            box-shadow: 0 -2px 10px rgba(0,0,0,0.03);
         }
 
-
         .footer p {
-            color:#6B7280;
+            color: #6B7280;
         }
 
         @media(max-width: 768px) {
@@ -242,126 +221,172 @@
             }
         }
     </style>
-
 </head>
+
 <body>
 
     <div class="project-dashboard">
+
         <h1>My Creative Projects</h1>
+
         <div class="title-divider">
             <span class="line"></span>
             <span class="dot"></span>
             <span class="line"></span>
         </div>
+
         <p class="project-desc">
-    A curated collection of websites, creative assignments,
-    and digital experiences crafted through design and development.
-</p>
+            A curated collection of websites, creative assignments,
+            and digital experiences crafted through design and development.
+        </p>
 
         <a href="index.html" class="home-btn">
             ← Back To Portfolio Home
         </a>
 
         <h2 class="section-title">
-    Selected Works
-</h2>
+            Selected Works
+        </h2>
 
-  <div class="portal-grid">
+        <div class="portal-grid">
 
-    <!-- Arena Animation & Student Assignments -->
-    <div class="portal-card">
-        <div>
+            <!-- Arena Animation & Student Assignments -->
+            <div class="portal-card">
+                <div>
+                    <div class="project-number">
+                        01 / CREATIVE LEARNING
+                    </div>
 
-            <div class="project-number">
-    01 / CREATIVE LEARNING
-</div>
-            <h3>Arena Animation & Student Assignments</h3>
+                    <h3>Arena Animation & Student Assignments</h3>
 
-            <p>
-                A complete creative learning showcase featuring Arena Animation
-                website design, student assignments, digital artwork,
-                motion graphics, visual experiments, and creative projects.
-            </p>
+                    <p>
+                        A complete creative learning showcase featuring Arena Animation
+                        website design, student assignments, digital artwork,
+                        motion graphics, visual experiments, and creative projects.
+                    </p>
+                </div>
+
+                <a href="Arena-Animation/index.html"
+                   class="launch-btn btn-orange">
+                    Explore Project
+                </a>
+            </div>
+
+            <!-- Travel Host Website -->
+            <div class="portal-card">
+                <div>
+                    <div class="project-number">
+                        02 / TRAVEL & EXPERIENCE
+                    </div>
+
+                    <h3>Travel Host Website</h3>
+
+                    <p>
+                        A travel-focused website concept featuring destinations,
+                        travel services, beautiful visual sections, and a responsive
+                        user-friendly experience.
+                    </p>
+                </div>
+
+                <a href="Travel Host/indextravel.html"
+                   class="launch-btn btn-yellow">
+                    Explore Project
+                </a>
+            </div>
+
+            <!-- India's Commonwealth Games 2026 -->
+            <div class="portal-card">
+                <div>
+                    <div class="project-number">
+                        03 / SPORTS & EVENT
+                    </div>
+
+                    <h3>India's Commonwealth Games 2026</h3>
+
+                    <p>
+                        A premium sports website concept created around India's
+                        Commonwealth Games 2026, combining modern visual design,
+                        event information, sports presentation, and interactive
+                        sections.
+                    </p>
+                </div>
+
+                <a href="India's Commenwealth Games 2026/indexcommonwealth.html"
+                   class="launch-btn btn-orange">
+                    Explore Project
+                </a>
+            </div>
+
+            <!-- Sustainable Energy -->
+            <div class="portal-card">
+                <div>
+                    <div class="project-number">
+                        04 / GREEN ENERGY
+                    </div>
+
+                    <h3>Sustainable Energy</h3>
+
+                    <p>
+                        A modern sustainable energy website concept focused on
+                        renewable energy, clean power, green technology, and a
+                        smarter future. Designed to present sustainable solutions
+                        through a clean, informative, and visually engaging experience.
+                    </p>
+                </div>
+
+                <a href="AERONIVA/index.html"
+                   class="launch-btn btn-orange">
+                    Explore Project
+                </a>
+            </div>
+
+            <!-- MOVENTIX Video Production Website -->
+            <div class="portal-card">
+                <div>
+                    <div class="project-number">
+                        05 / VIDEO PRODUCTION
+                    </div>
+
+                    <h3>MOVENTIX</h3>
+
+                    <p>
+                        A creative video production and content studio website
+                        featuring corporate films, podcast production, event
+                        coverage, branded content, and professional video editing.
+                        Designed to showcase visual storytelling and creative media.
+                    </p>
+                </div>
+
+                <a href="MOVENTIX/index.html"
+                   class="launch-btn btn-orange">
+                    Explore Project
+                </a>
+            </div>
+
+            <!-- Magical Studio Makeover Website -->
+            <div class="portal-card">
+                <div>
+                    <div class="project-number">
+                        06 / BEAUTY & MAKEOVER
+                    </div>
+
+                    <h3>Magical Studio</h3>
+
+                    <p>
+                        A beauty and makeover website concept featuring bridal
+                        makeovers, party glam, soft glam, and hair styling.
+                        Designed with elegant visuals, a beauty lookbook,
+                        personalised services, and appointment booking.
+                    </p>
+                </div>
+
+                <a href="Magical Studio/index.html"
+                   class="launch-btn btn-yellow">
+                    Explore Project
+                </a>
+            </div>
+
         </div>
-
-        <a href="Arena-Animation/index.html"
-           class="launch-btn btn-orange">
-            Explore Project
-        </a>
-    </div>
-
-    <!-- Travel Host Website -->
-    <div class="portal-card">
-        <div>
-
-            <div class="project-number">
-    02 / TRAVEL & EXPERIENCE
-</div>
-            <h3>Travel Host Website</h3>
-
-            <p>
-                A travel-focused website concept featuring destinations,
-                travel services, beautiful visual sections, and a responsive
-                user-friendly experience.
-            </p>
-        </div>
-
-        <a href="Travel Host/indextravel.html"
-           class="launch-btn btn-yellow">
-            Explore Project
-        </a>
-    </div>
-
-    <!-- India's Commonwealth Games 2026 -->
-    <div class="portal-card">
-        <div>
-
-            <div class="project-number">
-    03 / SPORTS & EVENT
-</div>
-            <h3>India's Commonwealth Games 2026</h3>
-
-            <p>
-                A premium sports website concept created around India's
-                Commonwealth Games 2026, combining modern visual design,
-                event information, sports presentation, and interactive
-                sections.
-            </p>
-        </div>
-
-        <a href="India's Commenwealth Games 2026/indexcommonwealth.html"
-            class="launch-btn btn-orange">
-              Explore Project
-        </a>
-    </div>
-
-    <!-- Sustainable Energy -->
-    <div class="portal-card">
-    <div>
-
-        <div class="project-number">
-            04 / GREEN ENERGY
-        </div>
-
-        <h3>Sustainable Energy</h3>
-
-        <p>
-            A modern sustainable energy website concept focused on
-            renewable energy, clean power, green technology, and a
-            smarter future. Designed to present sustainable solutions
-            through a clean, informative, and visually engaging experience.
-        </p>
-
-    </div>
-
-    <a href="AERONIVA/index.html"
-        class="launch-btn btn-orange">
-        Explore Project
-    </a>
-
-</div>
-
-</div>
     </div>
 
     <footer class="footer">
